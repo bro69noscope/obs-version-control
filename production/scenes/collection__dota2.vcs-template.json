@@ -527,7 +527,7 @@
       "settings": {
         "read_from_file": false,
         "outline": true,
-        "text": "BRB in test mins\nElapsed: 22:12",
+        "text": "BRB in test mins\nElapsed: 13:36",
         "antialiasing": true
       },
       "mixers": 0,
@@ -823,7 +823,7 @@
           "versioned_id": "audio_monitor",
           "settings": {
             "deviceName": "9/10 (2- USB PNP SOUND DEVICE)",
-            "device": "{0.0.0.00000000}.{762d00e0-9e04-4e71-8246-90aacfa8ad6c}"
+            "device": "{0.0.0.00000000}.{5d33e019-aef2-4d42-8142-f205a7180f34}"
           },
           "mixers": 255,
           "sync": 0,
@@ -1623,16 +1623,17 @@
       "push-to-talk-delay": 0,
       "hotkeys": {
         "OBSBasic.SelectScene": [],
+        "libobs.show_scene_item.1": [],
+        "libobs.hide_scene_item.1": [],
+        "libobs.show_scene_item.5": [],
+        "libobs.hide_scene_item.5": [],
         "source_record.enable": [],
         "source_record.disable": [],
         "source_record.PauseRecording": [],
         "source_record.UnpauseRecording": [],
         "source_record.SplitRecording": [],
         "source_record.AddChapterMarker": [],
-        "libobs.show_scene_item.1": [],
-        "libobs.hide_scene_item.1": [],
-        "libobs.show_scene_item.5": [],
-        "libobs.hide_scene_item.5": []
+        "source_record.SaveReplay": []
       },
       "deinterlace_mode": 0,
       "deinterlace_field_order": 0,
@@ -2319,7 +2320,7 @@
           {
             "name": "text__brb_in_x_mins",
             "source_uuid": "1ff67ca3-1ce9-4018-87cf-35ce39cceaf8",
-            "visible": true,
+            "visible": false,
             "locked": false,
             "rot": 0.0,
             "scale_ref": {

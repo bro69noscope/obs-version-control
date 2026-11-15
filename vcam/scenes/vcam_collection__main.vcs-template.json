@@ -1,7 +1,7 @@
 {
   "name": "vcam_collection__main",
   "DesktopAudioDevice1": {
-    "prev_ver": 553648128,
+    "prev_ver": 553648129,
     "name": "Desktop Audio",
     "uuid": "ba5071cf-1746-4878-8762-b227c86c372b",
     "id": "wasapi_output_capture",
@@ -35,7 +35,7 @@
     "private_settings": {}
   },
   "AuxAudioDevice1": {
-    "prev_ver": 553648128,
+    "prev_ver": 553648129,
     "name": "Mic/Aux",
     "uuid": "c2106d7b-1a88-44ef-85b7-f34243b6776b",
     "id": "wasapi_input_capture",
@@ -70,7 +70,7 @@
   },
   "sources": [
     {
-      "prev_ver": 553648128,
+      "prev_ver": 553648129,
       "name": "capture__device__vcam_facecam",
       "uuid": "043c95da-274a-49e3-a38c-4dfed7b445bd",
       "id": "dshow_input",
@@ -106,7 +106,7 @@
       "private_settings": {}
     },
     {
-      "prev_ver": 553648128,
+      "prev_ver": 553648129,
       "name": "scene__vcam_facecam",
       "uuid": "eacd2f1b-58a5-4dca-9e03-c434302da4ee",
       "id": "scene",

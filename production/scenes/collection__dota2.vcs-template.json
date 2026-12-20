@@ -170,7 +170,7 @@
       "settings": {
         "device_id": "{{MAIN_CAMERA_DEVICE}}",
         "last_video_device_id": "{{MAIN_CAMERA_DEVICE}}",
-        "video_device_id": "OBS Virtual Camera:",
+        "video_device_id": "{{MAIN_CAMERA_DEVICE}}",
         "active": true
       },
       "mixers": 192,
@@ -3119,7 +3119,7 @@
           {
             "name": "scene__layer_ig__dotabod",
             "source_uuid": "67967287-28c5-4fad-8bf6-51748888594e",
-            "visible": true,
+            "visible": false,
             "locked": false,
             "rot": 0.0,
             "scale_ref": {

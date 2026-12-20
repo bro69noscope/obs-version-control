@@ -1049,6 +1049,44 @@
     },
     {
       "prev_ver": 553648131,
+      "name": "Browser",
+      "uuid": "fc0e6f88-bc99-4377-8ce0-2eafc96b4969",
+      "id": "browser_source",
+      "versioned_id": "browser_source",
+      "settings": {
+        "url": "https://dotabod.com/overlay/fbe51dd4-e2fb-4951-adfc-8d4ffedc6cda",
+        "css": "",
+        "width": 1920,
+        "height": 1080
+      },
+      "mixers": 255,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1.0,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "push-to-mute": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk": false,
+      "push-to-talk-delay": 0,
+      "hotkeys": {
+        "libobs.mute": [],
+        "libobs.unmute": [],
+        "libobs.monitor-on": [],
+        "libobs.monitor-off": [],
+        "libobs.push-to-mute": [],
+        "libobs.push-to-talk": [],
+        "ObsBrowser.Refresh": []
+      },
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "monitoring_type": 0,
+      "monitoring_enabled": false,
+      "private_settings": {}
+    },
+    {
+      "prev_ver": 553648131,
       "name": "scene__layer__facecam",
       "uuid": "0496eed9-07df-46f4-83bd-53a54a834ec5",
       "id": "scene",
@@ -2565,7 +2603,7 @@
           {
             "name": "capture__game__eyetracker",
             "source_uuid": "3f1ea140-7bcd-477b-b627-b22eb7cf9d5f",
-            "visible": false,
+            "visible": true,
             "locked": false,
             "rot": 0.0,
             "scale_ref": {
@@ -2910,7 +2948,7 @@
       "id": "scene",
       "versioned_id": "scene",
       "settings": {
-        "id_counter": 68,
+        "id_counter": 69,
         "custom_size": false,
         "items": [
           {
@@ -3042,6 +3080,61 @@
             "crop_right": 0,
             "crop_bottom": 0,
             "id": 65,
+            "group_item_backup": false,
+            "pos": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "pos_rel": {
+              "x": -1.7777777910232544,
+              "y": -1.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0
+            },
+            "scale_rel": {
+              "x": 1.0,
+              "y": 1.0
+            },
+            "bounds": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "bounds_rel": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {}
+          },
+          {
+            "name": "scene__layer_ig__dotabod",
+            "source_uuid": "67967287-28c5-4fad-8bf6-51748888594e",
+            "visible": true,
+            "locked": false,
+            "rot": 0.0,
+            "scale_ref": {
+              "x": 1920.0,
+              "y": 1080.0
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 69,
             "group_item_backup": false,
             "pos": {
               "x": 0.0,
@@ -3326,7 +3419,9 @@
         "libobs.show_scene_item.66": [],
         "libobs.hide_scene_item.66": [],
         "libobs.show_scene_item.68": [],
-        "libobs.hide_scene_item.68": []
+        "libobs.hide_scene_item.68": [],
+        "libobs.show_scene_item.69": [],
+        "libobs.hide_scene_item.69": []
       },
       "deinterlace_mode": 0,
       "deinterlace_field_order": 0,
@@ -3671,7 +3766,7 @@
           {
             "name": "clone__always_hide",
             "source_uuid": "68a601a8-ee5f-4316-872d-5ea8babd715b",
-            "visible": true,
+            "visible": false,
             "locked": false,
             "rot": 0.0,
             "scale_ref": {
@@ -4815,6 +4910,96 @@
           "private_settings": {}
         }
       ]
+    },
+    {
+      "prev_ver": 553648131,
+      "name": "scene__layer_ig__dotabod",
+      "uuid": "67967287-28c5-4fad-8bf6-51748888594e",
+      "id": "scene",
+      "versioned_id": "scene",
+      "settings": {
+        "id_counter": 1,
+        "custom_size": false,
+        "items": [
+          {
+            "name": "Browser",
+            "source_uuid": "fc0e6f88-bc99-4377-8ce0-2eafc96b4969",
+            "visible": true,
+            "locked": false,
+            "rot": 0.0,
+            "scale_ref": {
+              "x": 1920.0,
+              "y": 1080.0
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 1,
+            "group_item_backup": false,
+            "pos": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "pos_rel": {
+              "x": -1.7777777910232544,
+              "y": -1.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0
+            },
+            "scale_rel": {
+              "x": 1.0,
+              "y": 1.0
+            },
+            "bounds": {
+              "x": 1920.0,
+              "y": 1080.0
+            },
+            "bounds_rel": {
+              "x": 3.555555582046509,
+              "y": 2.0
+            },
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {}
+          }
+        ]
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1.0,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "push-to-mute": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk": false,
+      "push-to-talk-delay": 0,
+      "hotkeys": {
+        "OBSBasic.SelectScene": [],
+        "libobs.show_scene_item.1": [],
+        "libobs.hide_scene_item.1": []
+      },
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "monitoring_type": 0,
+      "monitoring_enabled": false,
+      "canvas_uuid": "6c69626f-6273-4c00-9d88-c5136d61696e",
+      "private_settings": {}
     }
   ],
   "groups": [],
@@ -4863,6 +5048,9 @@
     },
     {
       "name": "scene__layer_ig__audio_clips_media"
+    },
+    {
+      "name": "scene__layer_ig__dotabod"
     },
     {
       "name": "scene__layer_ig__fundamental_sources"

@@ -170,7 +170,7 @@
       "settings": {
         "device_id": "{{MAIN_CAMERA_DEVICE}}",
         "last_video_device_id": "{{MAIN_CAMERA_DEVICE}}",
-        "video_device_id": "{{MAIN_CAMERA_DEVICE}}",
+        "video_device_id": "OBS Virtual Camera:",
         "active": true
       },
       "mixers": 192,
@@ -527,8 +527,8 @@
       "settings": {
         "read_from_file": false,
         "outline": true,
-        "antialiasing": true,
-        "text": "BRB in 2 mins\nElapsed: 01:48"
+        "text": "BRB in 2 mins\nElapsed: 01:48",
+        "antialiasing": true
       },
       "mixers": 0,
       "sync": 0,

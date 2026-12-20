@@ -170,7 +170,7 @@
       "settings": {
         "device_id": "{{MAIN_CAMERA_DEVICE}}",
         "last_video_device_id": "{{MAIN_CAMERA_DEVICE}}",
-        "video_device_id": "OBS Virtual Camera:",
+        "video_device_id": "{{MAIN_CAMERA_DEVICE}}",
         "active": true
       },
       "mixers": 192,
@@ -527,8 +527,8 @@
       "settings": {
         "read_from_file": false,
         "outline": true,
-        "text": "BRB in 1 min\nElapsed: 09:26",
-        "antialiasing": true
+        "antialiasing": true,
+        "text": "BRB in 2 mins\nElapsed: 01:48"
       },
       "mixers": 0,
       "sync": 0,
@@ -823,7 +823,7 @@
           "versioned_id": "audio_monitor",
           "settings": {
             "deviceName": "9/10 (2- USB PNP SOUND DEVICE)",
-            "device": "{0.0.0.00000000}.{5d33e019-aef2-4d42-8142-f205a7180f34}"
+            "device": "{0.0.0.00000000}.{3af04e25-8a99-415e-96c0-353b3a6cdb1c}"
           },
           "mixers": 255,
           "sync": 0,
@@ -1623,17 +1623,17 @@
       "push-to-talk-delay": 0,
       "hotkeys": {
         "OBSBasic.SelectScene": [],
+        "libobs.show_scene_item.1": [],
+        "libobs.hide_scene_item.1": [],
+        "libobs.show_scene_item.5": [],
+        "libobs.hide_scene_item.5": [],
         "source_record.enable": [],
         "source_record.disable": [],
         "source_record.PauseRecording": [],
         "source_record.UnpauseRecording": [],
         "source_record.SplitRecording": [],
         "source_record.AddChapterMarker": [],
-        "source_record.SaveReplay": [],
-        "libobs.show_scene_item.1": [],
-        "libobs.hide_scene_item.1": [],
-        "libobs.show_scene_item.5": [],
-        "libobs.hide_scene_item.5": []
+        "source_record.SaveReplay": []
       },
       "deinterlace_mode": 0,
       "deinterlace_field_order": 0,

@@ -556,7 +556,7 @@
       "versioned_id": "browser_source",
       "settings": {
         "is_local_file": false,
-        "local_file": "{{BRO_NLLS_REPO_PATH}}external/html/alerts-overlays/production/alerts-overlay.production.html",
+        "local_file": "{{BRO_NLLS_REPO_PATH}}/external/html/alerts-overlays/production/alerts-overlay.production.html",
         "url": "{{ALERTS_OVERLAYS_STATIC_BASE_URL}}/production/alerts-overlay.production.html?env=production",
         "width": 1920,
         "height": 1080,
@@ -741,7 +741,7 @@
       "id": "ffmpeg_source",
       "versioned_id": "ffmpeg_source",
       "settings": {
-        "local_file": "{{STREAMING_DATA_PATH}}Music/Ghost in the Shell_ Stand Alone Complex _Cyberbird (-9db).wav",
+        "local_file": "{{STREAMING_DATA_PATH}}/Music/Ghost in the Shell_ Stand Alone Complex _Cyberbird (-9db).wav",
         "is_local_file": true
       },
       "mixers": 255,
@@ -781,7 +781,7 @@
       "versioned_id": "ffmpeg_source",
       "settings": {
         "close_when_inactive": false,
-        "local_file": "{{STREAMING_DATA_PATH}}audio-clips/Narrator Test v3 (-6db).wav",
+        "local_file": "{{STREAMING_DATA_PATH}}/audio-clips/Narrator Test v3 (-6db).wav",
         "is_local_file": true
       },
       "mixers": 255,
@@ -888,7 +888,7 @@
       "id": "image_source",
       "versioned_id": "image_source",
       "settings": {
-        "file": "{{STREAMING_DATA_PATH}}Pictures/Retarded_mates/pic1.png"
+        "file": "{{STREAMING_DATA_PATH}}/Pictures/Retarded_mates/pic1.png"
       },
       "mixers": 0,
       "sync": 0,
@@ -982,7 +982,7 @@
       "id": "ffmpeg_source",
       "versioned_id": "ffmpeg_source",
       "settings": {
-        "local_file": "{{STREAMING_DATA_PATH}}video-clips/ladies and gents outlined v8 (6s).avi"
+        "local_file": "{{STREAMING_DATA_PATH}}/video-clips/ladies and gents outlined v8 (6s).avi"
       },
       "mixers": 255,
       "sync": 0,
@@ -4862,7 +4862,7 @@
           "id": "clut_filter",
           "versioned_id": "clut_filter",
           "settings": {
-            "image_path": "{{STREAMING_DATA_PATH}}LUTS/Warm_goldish.cube"
+            "image_path": "{{STREAMING_DATA_PATH}}/LUTS/Warm_goldish.cube"
           },
           "mixers": 0,
           "sync": 0,

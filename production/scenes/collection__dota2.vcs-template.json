@@ -527,7 +527,7 @@
       "settings": {
         "read_from_file": false,
         "outline": true,
-        "text": "BRB in 2 mins\nElapsed: 01:48",
+        "text": "BRB in 2 mins\nElapsed: 04:15",
         "antialiasing": true
       },
       "mixers": 0,
@@ -1055,9 +1055,9 @@
       "versioned_id": "browser_source",
       "settings": {
         "url": "https://dotabod.com/overlay/fbe51dd4-e2fb-4951-adfc-8d4ffedc6cda",
-        "css": "",
         "width": 1920,
-        "height": 1080
+        "height": 1080,
+        "css": ""
       },
       "mixers": 255,
       "sync": 0,
@@ -1661,17 +1661,17 @@
       "push-to-talk-delay": 0,
       "hotkeys": {
         "OBSBasic.SelectScene": [],
-        "libobs.show_scene_item.1": [],
-        "libobs.hide_scene_item.1": [],
-        "libobs.show_scene_item.5": [],
-        "libobs.hide_scene_item.5": [],
         "source_record.enable": [],
         "source_record.disable": [],
         "source_record.PauseRecording": [],
         "source_record.UnpauseRecording": [],
         "source_record.SplitRecording": [],
         "source_record.AddChapterMarker": [],
-        "source_record.SaveReplay": []
+        "source_record.SaveReplay": [],
+        "libobs.show_scene_item.1": [],
+        "libobs.hide_scene_item.1": [],
+        "libobs.show_scene_item.5": [],
+        "libobs.hide_scene_item.5": []
       },
       "deinterlace_mode": 0,
       "deinterlace_field_order": 0,
@@ -1702,7 +1702,7 @@
           "flags": 0,
           "volume": 1.0,
           "balance": 0.5,
-          "enabled": false,
+          "enabled": true,
           "muted": false,
           "push-to-mute": false,
           "push-to-mute-delay": 0,
@@ -3119,7 +3119,7 @@
           {
             "name": "scene__layer_ig__dotabod",
             "source_uuid": "67967287-28c5-4fad-8bf6-51748888594e",
-            "visible": false,
+            "visible": true,
             "locked": false,
             "rot": 0.0,
             "scale_ref": {
@@ -3412,6 +3412,8 @@
         "libobs.hide_scene_item.64": [],
         "libobs.show_scene_item.65": [],
         "libobs.hide_scene_item.65": [],
+        "libobs.show_scene_item.69": [],
+        "libobs.hide_scene_item.69": [],
         "libobs.show_scene_item.61": [],
         "libobs.hide_scene_item.61": [],
         "libobs.show_scene_item.62": [],
@@ -3419,9 +3421,7 @@
         "libobs.show_scene_item.66": [],
         "libobs.hide_scene_item.66": [],
         "libobs.show_scene_item.68": [],
-        "libobs.hide_scene_item.68": [],
-        "libobs.show_scene_item.69": [],
-        "libobs.hide_scene_item.69": []
+        "libobs.hide_scene_item.68": []
       },
       "deinterlace_mode": 0,
       "deinterlace_field_order": 0,
